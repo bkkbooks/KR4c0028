@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4c0028/WYG/v1/juan/16
+seq: 16
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 尤
+  hash: sha256:fa1918df957fc1112820ada34afe6745c98bdcd6dd2edb238f93fd7170be5479
+metadata:
+  title: 顔魯公文集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-11 08:04:56.172965'
+  source:
+    repository: kanripo
+    path: KR4c0028/KR4c0028_016.txt
+hash: sha256:3151ed8f21c316433e3f808bf57d5ec64e2d9180c3099cc0ca0d775a368dff01
