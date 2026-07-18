@@ -29,6 +29,7 @@ markers:
   - {type: line-break, offset: 9, content: '', id: KR4c0028_SBCK_004-1a05}
   - {type: indent, offset: 9, content: 　　　, id: KR4c0028_krp_004-bkkind4}
   - {type: punctuation, offset: 16, content: (, id: KR4c0028_krp_004-bkkpn1}
+  - {type: voice, offset: 16, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 18, content: ), id: KR4c0028_krp_004-bkkpn2}
   - {type: 'kr:newline', offset: 18, content: '
 
@@ -1158,6 +1159,7 @@ markers:
   - {type: substitution, offset: 3561, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: punctuation, offset: 3572, content: (, id: KR4c0028_krp_004-bkkpn3}
   - {type: variant, offset: 3572, length: 0, content: '', WYG: 新舊史並}
+  - {type: voice, offset: 3572, length: 8, name: note, id: n2}
   - {type: punctuation, offset: 3576, content: /, id: KR4c0028_krp_004-bkkpn4}
   - {type: variant, offset: 3576, length: 4, content: 新舊史並, WYG: ''}
   - {type: punctuation, offset: 3580, content: ), id: KR4c0028_krp_004-bkkpn5}
@@ -1220,6 +1222,7 @@ markers:
   - {type: line-break, offset: 3725, content: '', id: KR4c0028_SBCK_004-10b03}
   - {type: punctuation, offset: 3726, content: (, id: KR4c0028_krp_004-bkkpn6}
   - {type: variant, offset: 3726, length: 3, content: 二十年, WYG: ''}
+  - {type: voice, offset: 3726, length: 7, name: note, id: n3}
   - {type: punctuation, offset: 3729, content: /, id: KR4c0028_krp_004-bkkpn7}
   - {type: punctuation, offset: 3733, content: ), id: KR4c0028_krp_004-bkkpn8}
   - {type: variant, offset: 3733, length: 0, content: '', WYG: 二十年}
@@ -1244,6 +1247,7 @@ markers:
   - {type: variant, offset: 3774, length: 1, content: 賔, WYG: 賓}
   - {type: variant, offset: 3777, length: 4, content: 年二十二, WYG: ''}
   - {type: punctuation, offset: 3778, content: (, id: KR4c0028_krp_004-bkkpn9}
+  - {type: voice, offset: 3778, length: 8, name: note, id: n4}
   - {type: punctuation, offset: 3782, content: /, id: KR4c0028_krp_004-bkkpn10}
   - {type: punctuation, offset: 3786, content: ), id: KR4c0028_krp_004-bkkpn11}
   - {type: variant, offset: 3786, length: 0, content: '', WYG: 二十二年}
@@ -2550,4 +2554,4 @@ markers:
 
       ', id: KR4c0028_krp_004-bkkkrnewl444}
   back: []
-hash: sha256:dd08922fffa85b1c3da64d10ae20c4d886a36a1e678b3512eaabe195a47895bb
+hash: sha256:642d09d1d02e1ce70210cc90856018725eaa7ef851e817bbce5cd8712371d1a2

@@ -468,6 +468,7 @@ markers:
   - {type: line-break, offset: 1555, content: '', id: KR4c0028_SBCK_013-5a04}
   - {type: punctuation, offset: 1562, content: (, id: KR4c0028_krp_013-bkkpn1}
   - {type: variant, offset: 1562, length: 10, content: 清滌使法下文断缺當考, WYG: ''}
+  - {type: voice, offset: 1562, length: 21, name: note, id: n1}
   - {type: substitution, offset: 1568, original: 断, replacement: 斷, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17357}}
   - {type: punctuation, offset: 1572, content: /, id: KR4c0028_krp_013-bkkpn2}
   - {type: variant, offset: 1581, length: 1, content: 两, WYG: 兩}
@@ -1403,6 +1404,7 @@ markers:
   - {type: line-break, offset: 4674, content: '', id: KR4c0028_SBCK_013-13a06}
   - {type: punctuation, offset: 4677, content: (, id: KR4c0028_krp_013-bkkpn4}
   - {type: variant, offset: 4677, length: 0, content: '', WYG: 舊𦂳今望鄉四十里二百東去蘇州二百七十里}
+  - {type: voice, offset: 4677, length: 25, name: note, id: n2}
   - {type: punctuation, offset: 4689, content: /, id: KR4c0028_krp_013-bkkpn5}
   - {type: variant, offset: 4689, length: 13, content: 舊緊今望鄉四十里二百東去州, WYG: ''}
   - {type: variant, offset: 4690, length: 1, content: 緊, SBCK: 􅂃}
@@ -1414,6 +1416,7 @@ markers:
   - {type: line-break, offset: 4705, content: '', id: KR4c0028_SBCK_013-13a07}
   - {type: punctuation, offset: 4705, content: (, id: KR4c0028_krp_013-bkkpn7}
   - {type: variant, offset: 4705, length: 0, content: '', WYG: 六百四十七里西去宣州三百一十七里北}
+  - {type: voice, offset: 4705, length: 40, name: note, id: n3}
   - {type: punctuation, offset: 4722, content: /, id: KR4c0028_krp_013-bkkpn8}
   - {type: variant, offset: 4722, length: 1, content: 六, WYG: 七}
   - {type: variant, offset: 4724, length: 2, content: 四十, WYG: ''}
@@ -1798,6 +1801,7 @@ markers:
   - {type: indent, offset: 5051, content: 　　, id: KR4c0028_krp_013-bkkind73}
   - {type: punctuation, offset: 5053, content: (, id: KR4c0028_krp_013-bkkpn13}
   - {type: variant, offset: 5053, length: 0, content: '', WYG: 周迴四萬}
+  - {type: voice, offset: 5053, length: 7, name: note, id: n4}
   - {type: punctuation, offset: 5056, content: /, id: KR4c0028_krp_013-bkkpn14}
   - {type: variant, offset: 5056, length: 4, content: 周廽四萬, WYG: ''}
   - {type: punctuation, offset: 5060, content: ), id: KR4c0028_krp_013-bkkpn15}
@@ -1826,4 +1830,4 @@ markers:
   - {type: variant, offset: 5074, length: 0, content: '', WYG: 欽定四庫全書顔魯公集巻十四唐顔真卿撰記}
   - {type: page-break, offset: 5074, content: '', id: KR4c0028_WYG_014-1a, image: WYG1071/WYG1071-0672a.png}
   back: []
-hash: sha256:c7e212342ca96230c7da973e8be6664520df5defafab445d909c04626a5b2e45
+hash: sha256:14700d9cf6347a9cdf63b628dd62866a6d298b6886c719b96b192ab2961a14b6
